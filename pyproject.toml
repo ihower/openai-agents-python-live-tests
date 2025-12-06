@@ -1,0 +1,12 @@
+[project]
+name = "openai-agents-python-live-tests"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai-agents[litellm]>=0.6.2",
+]
+
+[tool.uv.sources]
+openai-agents = { path = "../openai-agents-python", editable=true }
