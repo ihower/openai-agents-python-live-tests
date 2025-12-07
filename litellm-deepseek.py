@@ -39,6 +39,8 @@ print(result.final_output)
 print("----------")
 print(result.to_input_list())
 
+messages = result.to_input_list()
+
 print("================================================ Turn 2")
 
 messages.append( { "role": "user", "content": "summarize the above content, then use final_tool"})
